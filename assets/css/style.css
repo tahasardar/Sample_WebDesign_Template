@@ -17,7 +17,7 @@
   src: url('/assets/fonts/rabar.ttf');
 }
 
-#FF6200 body {
+body {
   font-family: 'Rabar_013';
   background: #f6f9ff;
   color: #444444;
