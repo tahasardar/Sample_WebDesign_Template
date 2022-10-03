@@ -12,6 +12,10 @@
   scroll-behavior: smooth;
 }
 
+@font-face {
+  font-family: 'Rabar_013';
+  src: url('/assets/fonts/rabar.ttf');
+}
 
 #FF6200 body {
   font-family: 'Rabar_013';
