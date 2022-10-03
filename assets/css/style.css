@@ -8,12 +8,20 @@
 /*--------------------------------------------------------------
 # General
 --------------------------------------------------------------*/
+
 :root {
   scroll-behavior: smooth;
+}
+.img1{
+  padding: 0.4rem !important;
+  border-radius: 0.8rem !important;
 }
 .post-img{
   margin: 0!important;
   padding: 0!important;
+  height:auto;
+  width:100%;
+  padding: 1rem;
 }
 
 @font-face {
@@ -256,7 +264,31 @@ h6 {
   color: #798eb3;
   padding: 15px;
 }
-
+.card-body h5:hover{
+  color: #FF6200;
+}
+.post h5{
+  margin: 0.6rem 0 1.5rem 0;
+  padding-right: 10px;
+  border-right: 4px solid salmon;
+  border-bottom-right-radius: 1rem;
+  border-top-right-radius: 0.5rem;
+}
+.slider{
+  margin: 1rem 0;
+}
+.carousel-item img{
+  border-radius: 0.6rem;
+  
+}
+.card-text{
+  color: gray;
+  white-space: nowrap; 
+  width: 100%; 
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  
+}
 .card-title {
   padding: 20px 0 15px 0;
   font-size: 18px;
@@ -344,18 +376,21 @@ h6 {
 .breadcrumb a:hover {
   color: #51678f;
 }
-
+.ac::after{
+  content: " / ";
+  margin: 0 0.2rem;
+}
 .breadcrumb .breadcrumb-item::before {
   color: #899bbd;
-content: " " !important;
+  content: " " !important;
 }
-.breadcrumb-item::after{
-  content: " / ";
-}
+
+
 
 .breadcrumb .active {
   color: #51678f;
   font-weight: 600;
+  margin: 0 0.2rem;
 }
 
 /* Bordered Tabs */
@@ -391,6 +426,7 @@ content: " " !important;
   .logo {
     width: 280px;
   }
+  
 }
 
 .logo img {
@@ -666,7 +702,9 @@ content: " " !important;
 }
 
 @media (min-width: 1200px) {
-
+.carousel-item img {
+  height: 20rem;
+}
   #main,
   #footer {
     margin-right: 300px;
@@ -674,6 +712,9 @@ content: " " !important;
 }
 
 @media (max-width: 1199px) {
+  .carousel-item img {
+    height: 10rem;
+  }
   .toggle-sidebar .sidebar {
     right: 0;
   }
@@ -723,7 +764,7 @@ content: " " !important;
   color: #FF6200;
   transition: 0.3;
   background: #f6f9ff;
-  padding: 10px 15px;
+  padding: 15px 10px;
   border-radius: 4px;
 }
 
@@ -736,12 +777,12 @@ content: " " !important;
 .sidebar-nav .nav-link.collapsed {
   color: #000;
   background: #fff;
-  margin-right: 0.5rem;
+  
 }
 
 .sidebar-nav .nav-link.collapsed i {
   color: #899bbd;
-  margin-right: 0.5rem;
+  
 }
 
 .sidebar-nav .nav-link:hover {
@@ -762,11 +803,7 @@ content: " " !important;
   transform: rotate(180deg);
 }
 
-.sidebar-nav .nav-content {
-  padding: 5px 0 0 0;
-  margin: 0;
-  list-style: none;
-}
+
 
 .sidebar-nav .nav-content a {
   display: flex;
