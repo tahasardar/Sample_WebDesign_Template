@@ -14,7 +14,7 @@
 
 
 #FF6200 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: 'Rabar_013';
   background: #f6f9ff;
   color: #444444;
 }
@@ -35,7 +35,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Nunito", sans-serif;
+  font-family: 'Rabar_013';
 }
 
 /*--------------------------------------------------------------
@@ -254,7 +254,7 @@ h6 {
   font-size: 18px;
   font-weight: 500;
   color: #000;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Rabar_013';
 }
 
 .card-title span {
@@ -323,7 +323,7 @@ h6 {
 /* Breadcrumbs */
 .breadcrumb {
   font-size: 14px;
-  font-family: "Nunito", sans-serif;
+  font-family: 'Rabar_013';
   color: #899bbd;
   font-weight: 600;
 }
@@ -390,7 +390,7 @@ h6 {
   font-size: 26px;
   font-weight: 700;
   color: #000;
-  font-family: "Nunito", sans-serif;
+  font-family: 'Rabar_013';
 }
 
 .header {
@@ -1000,7 +1000,7 @@ h6 {
 }
 
 .iconslist .label {
-  font-family: var(--bs-font-monospace);
+  font-family: 'Rabar_013';
   display: inline-block;
   width: 100%;
   overflow: hidden;
