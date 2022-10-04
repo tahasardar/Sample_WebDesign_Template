@@ -267,12 +267,22 @@ h6 {
 .card-body h5:hover{
   color: #FF6200;
 }
+.post{
+  display: inline-flex;
+  align-content: center;
+  align-items: center;
+  
+}
+.post i{
+  font-size: 1.2rem;
+  color: orangered;
+  margin-bottom:0.6rem ;
+  
+}
 .post h5{
   margin: 0.6rem 0 1.5rem 0;
   padding-right: 10px;
-  border-right: 4px solid salmon;
-  border-bottom-right-radius: 1rem;
-  border-top-right-radius: 0.5rem;
+  
 }
 .slider{
   margin: 1rem 0;
