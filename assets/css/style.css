@@ -475,6 +475,8 @@ h6 {
 }
 
 @media (max-width: 1199px) {
+
+  
   .header .search-bar {
     position: fixed;
     top: 50px;
@@ -696,6 +698,7 @@ h6 {
 }
 
 @media (max-width: 1199px) {
+  
   .sidebar {
     right: -300px;
   }
@@ -731,7 +734,9 @@ h6 {
 }
 
 @media (min-width: 1200px) {
-
+  .carousel-item img {
+    height: 20rem;
+  }
   .toggle-sidebar #main,
   .toggle-sidebar #footer {
     margin-right: 0;
