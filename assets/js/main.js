@@ -4,6 +4,31 @@
 * Author: BootstrapMade.com
 * License: https://bootstrapmade.com/license/
 */
+
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyD6oV9p8tOzLDbGA46kSsMZmXxFGNqDAi4",
+  authDomain: "shekhan-tech.firebaseapp.com",
+  databaseURL: "https://shekhan-tech-default-rtdb.firebaseio.com",
+  projectId: "shekhan-tech",
+  storageBucket: "shekhan-tech.appspot.com",
+  messagingSenderId: "843293490358",
+  appId: "1:843293490358:web:053f9a44e446a1a10a3a17",
+  measurementId: "G-DLTCMQ9DZH"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+
+
 (function() {
   "use strict";
 
