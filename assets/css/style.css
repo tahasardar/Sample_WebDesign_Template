@@ -15,9 +15,8 @@
 .img1{
   padding: 0.4rem !important;
   border-radius: 0.8rem !important;
-  height:7.5rem;
-  width:11.5rem;
   object-fit: cover;
+  object-position: 0em;
 }
 .post-img{
   margin: 0!important;
