@@ -36,11 +36,11 @@
           <link
           href="../assets/css/style.css" rel="stylesheet">
      <!-- =======================================================
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               * Template Name: NiceAdmin - v2.4.0
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               * Template URL: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               * Author: BootstrapMade.com
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               * License: https://bootstrapmade.com/license/
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               ======================================================== -->
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                * Template Name: NiceAdmin - v2.4.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                * Template URL: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                * Author: BootstrapMade.com
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                * License: https://bootstrapmade.com/license/
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ======================================================== -->
      </head>
 
      <body>
@@ -487,30 +487,25 @@
 
                          <!-- Left side columns -->
                          <div class="col-lg-8">
-                              <div
-                                   class="col">
+                              <div id="sellerList" class="col"><!-- Sales Card -->
 
-                                   <!-- Sales Card -->
-                                 
-                                   <a href="#">
+                                   <!-- <div class="card mb-3">
+                                                                                                                                                                                         <div class="row g-0">
+                                                                                                                                                                                              <div class="col-md-4"><img src="" id="post-img" class="img-fluid  img1 rounded" alt="..."></div>
+                                                                                                                                                                                              <div class="col-md-8 rounded-circle">
+                                                                                                                                                                                                   <div class="card-body">
+                                                                                                                                                                                                        <h5 class="card-title" id="post-title"></h5>
+                                                                                                                                                                                                        <p class="card-text" id="post-description"></p>
+                                                                                                                                                                                                   </div>
+                                                                                                                                                                                              </div>
+                                                                                                                                                                                         </div>
+                                                                                                                                                                                    </div> -->
 
-                                        <div class="card mb-3">
-                                             <div class="row g-0">
-                                                  <div class="col-md-4">
-                                                       <img src="" id="post-img" class="img-fluid  img1 rounded" alt="...">
-                                                  </div>
-                                                  <div class="col-md-8 rounded-circle">
-                                                       <div class="card-body">
-                                                            <h5 class="card-title" id="post-title"></h5>
-                                                            <p class="card-text" id="post-description"></p>
-                                                       </div>
-                                                  </div>
-                                             </div>
-
-                                        </div>
-                                   </a>
-
-
+                                   <!-- <script>
+                                                                                                                                                                                                                  
+                                                                                                                                                                                                                  
+                                                                                                                                                                                                                                                          document.write('<a href="#"><div class="card mb-3"><div class="row g-0"><div class="col-md-4"><img src="" id="post-img" class="img-fluid  img1 rounded" alt="..."></div><div class="col-md-8 rounded-circle"><div class="card-body"><h5 class="card-title" id="post-title"></h5><p class="card-text" id="post-description"></p></div></div></div></div></a>')
+                                                                                                                                                                                                                                                     </script> -->
                               </div>
                          </div>
                          <!-- End Left side columns -->
@@ -563,20 +558,64 @@
                     measurementId: "G-DLTCMQ9DZH"
                };
                firebase.initializeApp(firebaseConfig);
-
-               // Get a reference to the database service
                const database = getDatabase(app);
           </script>
           <script>
+               // <div class="card mb-3">
+               //      <div class="row g-0">
+               //           <div class="col-md-4"><img src="" id="post-img" class="img-fluid  img1 rounded" alt="..."></div>
+               //           <div class="col-md-8 rounded-circle">
+               //                <div class="card-body">
+               //                     <h5 class="card-title" id="post-title"></h5>
+               //                     <p class="card-text" id="post-description"></p>
+               //                </div>
+               //           </div>
+               //      </div>
+               // </div>
+               function addItemsToList(title, image, desc) {
+                    var ul = document.getElementById('sellerList');
+                    var div1 = document.createElement('div');
+                    var div2 = document.createElement('div');
+                    var div3 = document.createElement('div');
+                    var div4 = document.createElement('div');
+                    var div5 = document.createElement('div');
+                    var h5 = document.createElement('h5');
+                    var p = document.createElement('p');
+                    var img = document.createElement('img')
+                    img.src = image;
+                    h5.innerHTML = title;
+                    p.innerHTML = desc;
+                    div1.classList.add('card','mb3')
+                    div2.classList.add('g-0','row')
+                    div3.classList.add('col-md-4')
+                    div4.classList.add('col-md-8','rounded-circle')
+                    div5.classList.add('card-body')
+                    img.classList.add('img-fluid','img1','rounded')
+                    h5.classList.add('card-title')
+                    p.classList.add('card-text')
+                    ul.appendChild(div1)
+                    div1.appendChild(div2)
+                    div2.appendChild(div3)
+                    div2.appendChild(div4)
+                    div3.appendChild(img)
+                    div4.appendChild(div5)
+                    div5.appendChild(h5);
+                    div5.appendChild(p);
+               }
 
-               firebase.database().ref("posts").on('value', function (snap) {
-                    snap.forEach(function (data) {
-                         document.getElementById('post-title').innerHTML = data.val().tittle;
-                         document.getElementById('post-img').src = data.val().img;
-                         document.getElementById('post-description').innerHTML = data.val().desc;
+               function getData() {
+                    firebase.database().ref("posts").on('value', function (snap) {
+                         snap.forEach(function (data) {
+                              let image = data.val().img;
+                              let title = data.val().title;
+                              let description = data.val().desc;
+                              addItemsToList(title, image, description);
 
+                         })
                     })
-               })
+               }
+               window.onload = getData();
+               
           </script>
           <!-- Vendor JS Files -->
           <script src="../assets/vendor/apexcharts/apexcharts.min.js"></script>
@@ -592,5 +631,4 @@
           <script src="../assets/js/main.js"></script>
 
      </body>
-
 </html>
