@@ -541,8 +541,8 @@
                     firebase.database().ref("posts").on('value', function (snap) {
                          snap.forEach(function (data) {
                               let image = data.val().img;
-                              let title = data.val().title;
-                              let description = data.val().desc;
+                              let title = data.val().titleba;
+                              let description = data.val().descba;
                               addItemsToList(title, image, description);
 
                          })
