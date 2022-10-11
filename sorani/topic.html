@@ -262,7 +262,7 @@
                                    </div>
 
                                    <div id="video" style="text-align:center ;" class="mb-3 embed-responsive rounded embed-responsive-21by9">
-                                        <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/zpOULjyy-n8?rel=0" allowfullscreen></iframe>
+                                        <iframe id="ytb" class="embed-responsive-item" src="" allowfullscreen></iframe>
                                    </div>
                                    <div id="download" class="text-center">
                                         <button type="button"  class="btn btn-success"><a href="http://" class="badge badge-success" target="_blank" rel="noopener noreferrer">دابەزاندن</a></button>
@@ -334,11 +334,13 @@
                const title = localStorage.getItem('title');
                const p = localStorage.getItem('desc');
                const img = localStorage.getItem('img');
+               const yt = localStorage.getItem('Youtube');
                document.getElementById('title').innerHTML = title;
                document.getElementById('p-1').innerHTML = title;
                document.getElementById('card-title').innerHTML = title;
                document.getElementById('card-p').innerHTML = p;
                document.getElementById('topic-img').src = img;
+               document.getElementById('ytb').src=yt;
           </script>
 
           <!-- Vendor JS Files -->

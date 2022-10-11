@@ -456,106 +456,99 @@
           <script src="https://www.gstatic.com/firebasejs/7.21.0/firebase-app.js"></script>
           <script src="https://www.gstatic.com/firebasejs/7.21.0/firebase-database.js"></script>
 
-          <script>
-               const firebaseConfig = {
-                    apiKey: "AIzaSyD6oV9p8tOzLDbGA46kSsMZmXxFGNqDAi4",
-                    authDomain: "shekhan-tech.firebaseapp.com",
-                    databaseURL: "https://shekhan-tech-default-rtdb.firebaseio.com",
-                    projectId: "shekhan-tech",
-                    storageBucket: "shekhan-tech.appspot.com",
-                    messagingSenderId: "843293490358",
-                    appId: "1:843293490358:web:053f9a44e446a1a10a3a17",
-                    measurementId: "G-DLTCMQ9DZH"
-               };
-               firebase.initializeApp(firebaseConfig);
+          <script src="../firebase.js">
+             
+            
           </script>
 
-          <script>
-               // <div class="card mb-3">
-               //      <div class="row g-0">
-               //           <div class="col-md-4"><img src="" id="post-img" class="img-fluid  img1 rounded" alt="..."></div>
-               //           <div class="col-md-8 rounded-circle">
-               //                <div class="card-body">
-               //                     <h5 class="card-title" id="post-title"></h5>
-               //                     <p class="card-text" id="post-description"></p>
-               //                </div>
-               //           </div>
-               //      </div>
-               // </div>
+<script>
+     // <div class="card mb-3">
+     //      <div class="row g-0">
+     //           <div class="col-md-4"><img src="" id="post-img" class="img-fluid  img1 rounded" alt="..."></div>
+     //           <div class="col-md-8 rounded-circle">
+     //                <div class="card-body">
+     //                     <h5 class="card-title" id="post-title"></h5>
+     //                     <p class="card-text" id="post-description"></p>
+     //                </div>
+     //           </div>
+     //      </div>
+     // </div>
 
-               function addItemsToList(title, image, desc) {
-                    var ul = document.getElementById('sellerList');
-                    var a = document.createElement('a')
-                    var div1 = document.createElement('div');
-                    var div2 = document.createElement('div');
-                    var div3 = document.createElement('div');
-                    var div4 = document.createElement('div');
-                    var div5 = document.createElement('div');
-                    var h5 = document.createElement('h5');
-                    var p = document.createElement('p');
-                    var img = document.createElement('img')
-                    img.src = image;
-                    h5.innerHTML = title;
-                    p.innerHTML = desc;
-                    div1.classList.add('card', 'mb3')
-                    div2.classList.add('g-0', 'row')
-                    div3.classList.add('col-md-4', 'img2')
-                    div4.classList.add('col-md-8', 'rounded-circle')
-                    div5.classList.add('card-body')
-                    img.classList.add('img-fluid', 'img1', 'rounded')
-                    h5.classList.add('card-title')
-                    p.classList.add('card-text')
-                    ul.appendChild(a)
-                    a.appendChild(div1)
-                    div1.appendChild(div2)
-                    div2.appendChild(div3)
-                    div2.appendChild(div4)
-                    div3.appendChild(img)
-                    div4.appendChild(div5)
-                    div5.appendChild(h5);
-                    div5.appendChild(p);
-                    a.addEventListener('click', function (e) {
-                         localStorage.setItem('title', title);
-                         localStorage.setItem('desc', desc);
-                         localStorage.setItem('img',image);
-                         window.location.href = 'topic.html';
-                    })
+     function addItemsToList(title, image, desc,yt) {
+          var ul = document.getElementById('sellerList');
+          var a = document.createElement('a')
+          var div1 = document.createElement('div');
+          var div2 = document.createElement('div');
+          var div3 = document.createElement('div');
+          var div4 = document.createElement('div');
+          var div5 = document.createElement('div');
+          var h5 = document.createElement('h5');
+          var p = document.createElement('p');
+          var img = document.createElement('img')
+          img.src = image;
+          h5.innerHTML = title;
+          p.innerHTML = desc;
+          div1.classList.add('card', 'mb3')
+          div2.classList.add('g-0', 'row')
+          div3.classList.add('col-md-4', 'img2')
+          div4.classList.add('col-md-8', 'rounded-circle')
+          div5.classList.add('card-body')
+          img.classList.add('img-fluid', 'img1', 'rounded')
+          h5.classList.add('card-title')
+          p.classList.add('card-text')
+          ul.appendChild(a)
+          a.appendChild(div1)
+          div1.appendChild(div2)
+          div2.appendChild(div3)
+          div2.appendChild(div4)
+          div3.appendChild(img)
+          div4.appendChild(div5)
+          div5.appendChild(h5);
+          div5.appendChild(p);
+          a.addEventListener('click', function (e) {
+               localStorage.setItem('title', title);
+               localStorage.setItem('desc', desc);
+               localStorage.setItem('img',image);
+               localStorage.setItem('Youtube',yt);
+               window.location.href = 'topic.html';
+          })
 
-               }
-               function addAdsToTop(imgss) {
-                    var carousel = document.getElementById('cas_slide');
-                    var div_ads = document.createElement('div')
-                    var img_ads = document.createElement('img');
-                    img_ads.classList.add('d-block', 'w-100');
-                    img_ads.src = imgss;
-                    div_ads.classList.add('carousel-item', "active");
-                    carousel.appendChild(div_ads)
-                    div_ads.appendChild(img_ads);
+     }
+     function addAdsToTop(imgss) {
+          var carousel = document.getElementById('cas_slide');
+          var div_ads = document.createElement('div')
+          var img_ads = document.createElement('img');
+          img_ads.classList.add('d-block', 'w-100');
+          img_ads.src = imgss;
+          div_ads.classList.add('carousel-item', "active");
+          carousel.appendChild(div_ads)
+          div_ads.appendChild(img_ads);
 
-               }
+     }
 
-               function getData() {
-                    firebase.database().ref("ads").on('value', function (snaps) {
-                         snaps.forEach(function (datas) {
-                              let image = datas.val().img;
-                              addAdsToTop(image);
+     function getData() {
+          firebase.database().ref("ads").on('value', function (snaps) {
+               snaps.forEach(function (datas) {
+                    let image = datas.val().img;
+                    addAdsToTop(image);
 
-                         })
-                    });
-                    firebase.database().ref("posts").on('value', function (snap) {
-                         snap.forEach(function (data) {
-                              let image = data.val().img;
-                              let title = data.val().titleso;
-                              let description = data.val().descso;
-                              addItemsToList(title, image, description);
+               })
+          });
+          firebase.database().ref("posts").on('value', function (snap) {
+               snap.forEach(function (data) {
+                    let image = data.val().img;
+                    let title = data.val().titleso;
+                    let description = data.val().descso;
+                    let ytb = data.val().YoutubeUrl;
+                    addItemsToList(title, image, description,ytb);
 
-                         })
-                    })
+               })
+          })
 
 
-               }
-               window.onload = getData();
-          </script>
+     }
+     window.onload = getData();
+</script>
 
           <!-- Vendor JS Files -->
           <script src="../assets/vendor/apexcharts/apexcharts.min.js"></script>
