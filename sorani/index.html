@@ -474,7 +474,7 @@
      //      </div>
      // </div>
 
-     function addItemsToList(title, image, desc,yt) {
+     function addItemsToList(title, image, desc,yt,isURL,url) {
           var ul = document.getElementById('sellerList');
           var a = document.createElement('a')
           var div1 = document.createElement('div');
@@ -510,6 +510,8 @@
                localStorage.setItem('desc', desc);
                localStorage.setItem('img',image);
                localStorage.setItem('Youtube',yt);
+               localStorage.setItem('isUrl',isURL);
+               localStorage.setItem('url',url);
                window.location.href = 'topic.html';
           })
 
@@ -537,10 +539,12 @@
           firebase.database().ref("posts").on('value', function (snap) {
                snap.forEach(function (data) {
                     let image = data.val().img;
-                    let title = data.val().titleso;
-                    let description = data.val().descso;
-                    let ytb = data.val().YoutubeUrl;
-                    addItemsToList(title, image, description,ytb);
+                              let title = data.val().titleso;
+                              let description = data.val().descso;
+                              let ytb = data.val().YoutubeUrl;
+                              let url = data.val().isUrl;
+                              let url_link = data.val().DownloadURL;
+                              addItemsToList(title, image, description, ytb,url,url_link);
 
                })
           })

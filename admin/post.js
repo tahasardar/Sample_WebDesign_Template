@@ -146,6 +146,7 @@ function _0x4205(_0x353557, _0x14941a) {
 function submitForm(_0x50b4ed) {
   const _0x1f0d0b = _0x55b3ce;
   _0x50b4ed[_0x1f0d0b(0x7c)]();
+
   const _0x22a29a = getElementVal(_0x1f0d0b(0x9a)),
     _0x4880b9 = getElementVal(_0x1f0d0b(0x98)),
     _0x24b692 = getElementVal(_0x1f0d0b(0x8c)),
@@ -154,6 +155,42 @@ function submitForm(_0x50b4ed) {
     _0x18e542 = getElementVal(_0x1f0d0b(0x87)),
     _0x24fddb = getElementVal(_0x1f0d0b(0x7e)),
     _0x26d2e8 = getElementVal("desc_en");
+  const downURL = getElementVal("downloadURL");
+
+  if (_0x4880b9 === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x22a29a === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x24b692 === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x466348 === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x32311b === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x18e542 === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x24fddb === "") {
+    alert("fill all...");
+    return;
+  }
+  if (_0x26d2e8 === "") {
+    alert("fill all...");
+    return;
+  }
+
+  var ISCHECK = downURL === "" ? false : true;
   saveData(
     _0x22a29a,
     _0x4880b9,
@@ -162,7 +199,9 @@ function submitForm(_0x50b4ed) {
     _0x24fddb,
     _0x26d2e8,
     _0x466348,
-    _0x32311b
+    _0x32311b,
+    downURL,
+    ISCHECK
   ),
     document[_0x1f0d0b(0x82)](_0x1f0d0b(0x80))["reset"](),
     console[_0x1f0d0b(0x81)](_0x1f0d0b(0x96)),
@@ -182,7 +221,9 @@ const saveData = (
     _0x5617d8,
     _0x41f10c,
     _0x3e2e0c,
-    _0x5172bb
+    _0x5172bb,
+    url,
+    check
   ) => {
     const _0x58bfae = _0x55b3ce;
     var _0x1df69b = Date[_0x58bfae(0x97)](),
@@ -198,6 +239,8 @@ const saveData = (
       descen: _0x41f10c,
       img: _0x3e2e0c,
       YoutubeUrl: _0x5172bb,
+      DownloadURL: url,
+      isUrl: check,
     });
   },
   getElementVal = (_0x391c67) => {

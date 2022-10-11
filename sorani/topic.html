@@ -186,7 +186,7 @@
                               <span>ڤیدیو</span>
 
                          </a>
-                         <a class="nav-link collapsed" href="#download">
+                         <a class="nav-link collapsed" href="#download_id">
                               <i class="bx bxs-download"></i>
                               <span>دابەزاندن</span>
 
@@ -264,8 +264,10 @@
                                    <div id="video" style="text-align:center ;" class="mb-3 embed-responsive rounded embed-responsive-21by9">
                                         <iframe id="ytb" class="embed-responsive-item" src="" allowfullscreen></iframe>
                                    </div>
-                                   <div id="download" class="text-center">
-                                        <button type="button"  class="btn btn-success"><a href="http://" class="badge badge-success" target="_blank" rel="noopener noreferrer">دابەزاندن</a></button>
+                                   <div id="download_id" class="text-center d-none">
+                                        <button type="button" class="btn btn-success">
+                                             <a id="downloadBTn" href="http://" class="badge badge-success" target="_blank" rel="noopener noreferrer">داگرتن</a>
+                                        </button>
 
                                    </div>
                                    <!-- <div class="card mb-3">
@@ -335,12 +337,21 @@
                const p = localStorage.getItem('desc');
                const img = localStorage.getItem('img');
                const yt = localStorage.getItem('Youtube');
+               var isurl = localStorage.getItem('isUrl');
+               if (isurl == "true") {
+                    document.getElementById('download_id').classList.remove('d-none')
+               
+               }
+               const urlLink = localStorage.getItem('url');
+               var a = document.getElementById('downloadBTn');
+               a.href = urlLink;
+              
                document.getElementById('title').innerHTML = title;
                document.getElementById('p-1').innerHTML = title;
                document.getElementById('card-title').innerHTML = title;
                document.getElementById('card-p').innerHTML = p;
                document.getElementById('topic-img').src = img;
-               document.getElementById('ytb').src=yt;
+               document.getElementById('ytb').src = yt;
           </script>
 
           <!-- Vendor JS Files -->
